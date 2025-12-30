@@ -1,5 +1,5 @@
 {
-	"name": "mcp-node-mssql",
+	"name": "@iflow-mcp/cwilby_mcp_node_mssql",
 	"author": "Cameron Wilby",
 	"description": "MCP Server for SQL Server using node-mssql",
 	"repository": {

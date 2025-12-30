@@ -1,0 +1,9 @@
+[2025-12-30 17:40:47] [SUCCESS] 本地测试: 成功获取到8个工具
+- get-tables: Get a list of all tables in the database
+- get-table: Get a specific table by name (参数: tableName)
+- get-stored-procedures: Get a list of all stored procedures in the database
+- get-stored-procedure: Get a specific stored procedure by name (参数: procedureName)
+- query: Query the database with a SQL statement (参数: query)
+- start-transaction: Start a new transaction
+- commit-transaction: Commit a transaction (参数: transactionId)
+- rollback-transaction: Rollback a transaction (参数: transactionId)
